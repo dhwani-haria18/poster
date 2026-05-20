@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: black;
+
+  font-family: Arial;
+}
+
+.text-box {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+
+  border: 6px solid yellow;
+  padding: 30px;
+ border-radius: 20px;
+
+  width: 70%;
+
+  background-image: url('https://plus.unsplash.com/premium_photo-1672201106193-18f61bd17e2d?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+
+  background-size: cover;
+  background-position: center;
+}
